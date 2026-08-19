@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 
-    <style>
+    <!-- <style>
         #heading {
             background-color: green;
             border: 2px solid rgb(42, 29, 54);
@@ -76,13 +76,13 @@
             color: black;
         }
  
-    </style>
+    </style> -->
 </head>
 
 <body>
     
 
-    <h1 id="heading">Hello, World</h1>
+    <!-- <h1 id="heading">Hello, World</h1>
 
     <div id="hi"></div>
 
@@ -104,7 +104,41 @@
 
         </div>
 
-    </div>
+    </div> --> 
+
+
+    <div class="red square"></div>
+    
+    <div class="green square"></div>
+    
+    <div class="blue square"></div>
+    <style>
+        .square{
+            width: 100px;
+            height: 100px;
+        }
+        .red{
+            background-color: red;
+            position: absolute;
+            z-index: -1;
+            margin: 10px;
+
+        }
+        .green{
+            background-color: green;
+            position: absolute;
+            z-index: -2;
+            margin: 20px;
+        }
+        .blue{
+            background-color: blue;
+            /* position: absolute; */
+            z-index: 5;
+
+        }
+    </style>
+    
+    
 
 </body>
 
